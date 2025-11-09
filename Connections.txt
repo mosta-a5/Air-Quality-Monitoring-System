@@ -1,0 +1,27 @@
+#Oled
+VCC ---> VCC
+GND ---> GND
+SCL ---> A5
+SDA ---> A4
+
+#DHT11
+VCC ---> VCC
+GND ---> GND
+out ---> 2
+
+#MQ135
+VCC ---> VCC
+GND ---> GND
+AO ---> A0
+
+#LEDs & Buzzer
+GND ---> GND
+Buzzer ---> 5
+Green ---> 9
+Yellow ---> 8
+Red ---> 7
+
+
+#Notes
+-It's preferable to use an external 5V source
+-Adjust the Humidity and Air Quality values to you Standard
